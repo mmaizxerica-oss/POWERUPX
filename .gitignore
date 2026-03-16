@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# builds
+build/
+dist/
+coverage/
+
+# env
+.env
+.env.*
+
+# logs
+*.log
+
+# macOS
+.DS_Store
