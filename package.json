@@ -1,0 +1,14 @@
+{
+  "name": "powerupx",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "echo \"Define dev workflow for apps/web and apps/api\"",
+    "build": "echo \"Define build workflow\"",
+    "test": "echo \"Define test workflow\""
+  }
+}
